@@ -1,33 +1,103 @@
-
-
-<h1 align="center">Hi 👋, I'm Niranjan Mishra</h1>
-<h3 align="center">I am a passionate frontend developer with skills in Linux,Shell scripting, and web technologies.</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=niranjanmishra004" alt="niranjanmishra004" /></a> </p>
-
-
-<img align="right" alt="codingGIF" width="400" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
-
-- 🔭 I’m currently working on: **WebDev** & **Shell Scripting** 
-
-- 🌱 I’m currently learning: **Web development and mobile development**
-
-- 📫 You can contact me in: **nm4883143@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/mishra.niran.jan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mishra.niran.jan" height="30" width="40" /></a>
-  
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  
+# Hi, I'm Niranjan Mishra 
+
+### Cloud Engineer | Aspiring Devops Engineer
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Building+Modern+Linux+Tools;DevOps+%26+Cloud+Engineer;Continuous+Learner+%26+Problem+Solver" alt="Typing SVG" />
+
 </div>
+
+---
+
+<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/660e8839e806a7a23f61b155be2e078a1cbd67f33c65b38994f8318cbd9e50f6/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f7167515567674143335066763638377150432f67697068792e676966">
+
+## Contact
+
+📧 **Primary Email:** nm4883143@gmail.com 
+📧 **Secondary Email:** niranjanmishra04@zohomail.in
+
+---
+
+## 💡 About Me
+
+- Currently working on **DevOps projects**, focusing on automation and infrastructure management
+- Learning and implementing **CI/CD pipelines**, **containerization (Docker)**, and **cloud deployment practices**
+- Open to collaboration on **system optimization**, **automation scripts**, or **infrastructure scaling**
+- Reachable via email for technical discussions or project proposals
+- **Pronouns:** Niranjan Mishra
+- Deeply passionate about **technology**, **reliability engineering**, **Security** and **continuous learning**
+
+<br clear="right"/>
+
+---
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌐 Connect with Me
+
+<p>
+  <a href="https://linkedin.com/in/niranjan-mishra-9042b3286" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/mishra.niran.jan" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=niranjanmishra004&show_icons=true&locale=en&layout=compact" alt="niranjanmishra004" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=niranjanmishra004&" alt="niranjanmishra004" /></p>
+<div align="center">
 
+## 🛠️ Languages and Tools
 
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Frontend Skills" />
+</p>
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash" alt="Programming Languages" />
+</p>
+
+### DevOps & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,gitlab,linux,jenkins,githubactions" alt="DevOps Tools" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=niranjanmishra004&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=FFFFFF" alt="GitHub Stats" width="48%" />
+</p>
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=niranjanmishra004&theme=react-dark&hide_border=true&bg_color=0D1117&color=2F81F7&line=2F81F7&point=FFFFFF" alt="Contribution Graph" width="48%" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+</div>
+
+---
