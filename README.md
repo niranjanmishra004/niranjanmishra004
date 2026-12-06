@@ -22,7 +22,7 @@
 
 ## 💡 About Me
 
-- Currently working on **DevOps projects**, focusing on automation and infrastructure management
+- Currently working as **Software Developer**, focusing on automation and infrastructure management
 - Learning and implementing **CI/CD pipelines**, **containerization (Docker)**, and **cloud deployment practices**
 - Open to collaboration on **system optimization**, **automation scripts**, or **infrastructure scaling**
 - Reachable via email for technical discussions or project proposals
@@ -62,19 +62,19 @@
 
 ## 🛠️ Languages and Tools
 
-### Frontend
+### FrontEnd
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Frontend Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,reactjs" alt="Frontend Skills" />
 </p>
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,bash,php,laravel,rust" alt="Programming Languages" />
 </p>
 
 ### DevOps & Cloud
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,gitlab,linux,jenkins,githubactions" alt="DevOps Tools" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,gitlab,linux,jenkins,githubactions,grafana" alt="DevOps Tools" />
 </p>
 
 </div>
