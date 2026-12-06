@@ -64,7 +64,7 @@
 
 ### FrontEnd
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,reactjs" alt="Frontend Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Frontend Skills" />
 </p>
 
 ### Programming Languages
