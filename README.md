@@ -1,4 +1,4 @@
-<div align="center">
+niranjanmishraoo812@gmail.com<div align="center">
   
 # Hi, I'm Niranjan Mishra 
 
@@ -14,7 +14,7 @@
 
 ## Contact
 
-📧 **Primary Email:** nm4883143@gmail.com 
+📧 **Primary Email:** niranjanmishraoo812@gmail.com 
 <br>
 📧 **Secondary Email:** niranjanmishra04@zohomail.in
 
